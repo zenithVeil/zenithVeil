@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="footerSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#112238" />
+      <stop offset="50%" stop-color="#223f61" />
+      <stop offset="100%" stop-color="#112238" />
+    </linearGradient>
+    <linearGradient id="snowRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <g id="footerSnow">
+      <circle cx="90" cy="20" r="2" fill="#ffffff" opacity="0.85" />
+      <circle cx="240" cy="55" r="1.6" fill="#bae6fd" opacity="0.75" />
+      <circle cx="390" cy="15" r="2.2" fill="#ffffff" opacity="0.9" />
+      <circle cx="540" cy="65" r="1.8" fill="#ffffff" opacity="0.8" />
+      <circle cx="690" cy="25" r="2.1" fill="#bae6fd" opacity="0.85" />
+      <circle cx="840" cy="50" r="1.7" fill="#ffffff" opacity="0.75" />
+      <circle cx="990" cy="18" r="2.3" fill="#ffffff" opacity="0.9" />
+      <circle cx="1120" cy="60" r="1.8" fill="#bae6fd" opacity="0.8" />
+    </g>
+  </defs>
+
+  <path d="M0,35 Q300,5 600,38 T1200,25 L1200,100 L0,100 Z" fill="url(#footerSky)" />
+  <path d="M0,72 Q280,52 580,76 T1200,64 L1200,100 L0,100 Z" fill="url(#snowRidge)" />
+  <path d="M0,84 Q360,68 720,86 T1200,78 L1200,100 L0,100 Z" fill="#ffffff" />
+
+  <g>
+    <use href="#footerSnow" y="0" />
+    <use href="#footerSnow" y="-100" />
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="10 100" dur="5s" repeatCount="indefinite" />
+  </g>
+</svg>
